@@ -1,0 +1,42 @@
+1.	Implement a Singleton class with thread safety and lazy initialization.
+2.	Write a program to demonstrate method overloading vs. overriding with real-world examples.
+3.	Given a polymorphic hierarchy, how will you write code to identify the runtime object type safely?
+4.	Write a Java program to remove duplicates from a List while preserving the insertion order.
+5.	Given a list of employees with name, department, and salary, use Streams API to:
+	a.	Get the employee with the second-highest salary.
+	b.	Group employees by department and calculate the average salary per department.
+6.	Implement a custom comparator for sorting complex objects (e.g., multiple fields).
+7.	Write a program to implement Producer-Consumer using BlockingQueue.
+8.	Use ExecutorService to submit tasks and return results using Callable and Future.
+9.	Implement a Thread-safe Singleton using double-checked locking.
+10.	Write a method that throws a custom checked exception when invalid data is passed.
+11.	Demonstrate the use of try-with-resources to handle file operations safely.
+12.	Parse a large log file and find the top 5 most frequent error messages using Streams.
+13.	Write code using Optional to avoid NullPointerException.
+14.	Check if a given string is a valid palindrome, ignoring case and non-alphanumeric characters.
+15.	Find the longest substring without repeating characters.
+16.	Implement LRU Cache using LinkedHashMap.
+17.	Write a Selenium script to:
+	a.	Open a browser
+	b.	Navigate to a URL
+	c.	Verify the page title
+	d.	Close the browser.
+18.	Write a script to select today’s date in a dynamic calendar widget.
+19.	Implement Explicit Wait for an element to become clickable and then perform a click.
+20.	Write code to handle:
+	a.	Mouse hover
+	b.	Drag and drop
+	c.	Scrolling using JavaScript Executor
+21.	Write code to:
+	a.	Handle multiple windows and switch back to the main window.
+	b.	Handle nested frames and perform an action on elements inside.
+22.	Read test data from Excel using Apache POI and execute a login test case.
+23.	Write code to set up DesiredCapabilities and run tests on Selenium Grid with multiple browsers.
+24.	Implement a PageFactory-based login page.
+25.	Write a step definition for a given Gherkin scenario.
+26.	Capture a screenshot on test failure and store it with a timestamp.
+27.	Write code to read configuration properties from a file and initialize WebDriver accordingly.
+28.	Implement headless browser testing with Chrome/Firefox.
+29.	Write reusable functions for wait, click, and element verification.
+30.	Explain how you would integrate Selenium tests with Jenkins and generate HTML reports using ExtentReports or Allure.
+
